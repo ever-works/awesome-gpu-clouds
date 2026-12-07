@@ -7,7 +7,7 @@ A curated directory of GPU clouds, GPU marketplaces and serverless GPU providers
 - [AI Training Platforms (4)](#ai-training-platforms)
 - [Bare-Metal & Reserved Clusters (4)](#bare-metal--reserved-clusters)
 - [Container Registries/Images (3)](#container-registriesimages)
-- [GPU Marketplaces (10)](#gpu-marketplaces)
+- [GPU Marketplaces (11)](#gpu-marketplaces)
 - [Hyperscalers (9)](#hyperscalers)
 - [Kubernetes GPU Platforms (2)](#kubernetes-gpu-platforms)
 - [Price Comparison Tools (3)](#price-comparison-tools)
@@ -38,6 +38,7 @@ A curated directory of GPU clouds, GPU marketplaces and serverless GPU providers
 ## GPU Marketplaces
 
 - [Akash Network](https://akash.network/) - Decentralized GPU marketplace built on open-source blockchain infrastructure. Allows users to lease compute from a global network of providers. Pricing is paid. ([Read more](/details/akash-network.md)) `Open Source` `Paid` `Api`
+- [CloudGPU](https://cloudgpu.app/rent-gpu) - On-demand GPU rental (billed by the minute or by the started hour, depending on the offer) and an OpenAI-compatible model API on one prepaid balance, with an MCP server for AI agents and a free VRAM calculator for 100 LLMs. ([Read more](/details/cloudgpu.md)) `Paid` `Api` `Cloud Gpu` `Marketplace`
 - [Hyperbolic](https://hyperbolic.xyz/) - Decentralized GPU marketplace aggregating compute for AI inference and training. Offers on-demand access to global GPU supply via API. Pricing is paid. ([Read more](/details/hyperbolic.md)) `Paid` `Api` `Ai Powered`
 - [io.net](https://io.net/) - Decentralized GPU network aggregating compute for AI and machine learning. Offers on-demand clusters via a marketplace model. Pricing is paid. ([Read more](/details/io-net.md)) `Paid` `Api` `Ai Powered`
 - [Prime Intellect](https://www.primeintellect.ai/) - Decentralized compute exchange aggregating 12+ providers for distributed training and inference, enabling access to aggregated GPU capacity across multiple clouds. ([Read more](/details/prime-intellect.md)) `Paid` `Marketplace` `Api`
